@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>เว็บไซต์ดอกไม้มงคล</title>
+  <style>
+    /* --- Global Layout --- */
+body {
+  font-family: 'Sarabun', sans-serif;
+  margin: 0;
+  background: #fffaf5;
+  color: #333;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* --- Responsive Banner --- */
+.banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-height: 250px;
+  object-fit: cover;
+}
+
+/* --- Navigation Bar --- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #e91e63;
+  padding: 10px 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.logo img {
+  height: 36px;
+  width: 36px;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.menu-buttons button {
+  background: none;
+  border: none;
+  color: white;
+  padding: 10px 14px;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+.menu-buttons button:hover,
+.menu-buttons button.active {
+  background: #ad1457;
+}
+
+/* --- Content Area --- */
+.content {
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.flower {
+  margin-bottom: 25px;
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.flower img {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  font-size: 14px;
+  color: #999;
+  padding: 20px;
+}
+
+/* --- Responsive for Small Screens --- */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu-buttons {
+    width: 100%;
+    justify-content: space-around;
+    margin-top: 10px;
+  }
+
+  .flower {
+    text-align: left;
+  }
+
+  .logo {
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .banner img {
+    max-height: 180px;
+  }
+
+  h1 {
+    font-size: 1.6em;
+  }
+
+  .content {
+    padding: 15px;
+  }
+}
+
+    .content {
+      padding: 30px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .page {
+      display: none;
+    }
+    .page.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  
+  <header>
+    <div class="banner">
+        <img src="https://img.salehere.co.th/p/1200x0/2024/06/18/pua2zyd24sp7.jpg" alt="แบนเนอร์ดอกไม้">
+  </header>
+
+  <nav>
+    <div class="logo">
+      <img src="https://i.postimg.cc/bYgMLV7B/logo-2.png" alt="โลโก้ดอกไม้มงคล">
+      <span>ดอกไม้มงคล</span>
+    </div>
+    <div class="menu-buttons">
+      <button class="tab-btn active" data-target="home">หน้าหลัก</button>
+      <button class="tab-btn" data-target="articles">บทความ</button>
+      <button class="tab-btn" data-target="about">เกี่ยวกับเรา</button>
+      <button class="tab-btn" data-target="contact">ติดต่อ</button>
+    </div>
+  </nav>
+<div style="text-align: center; margin: 20px 0;">
+  <input type="text" id="searchInput" placeholder="ค้นหาดอกไม้มงคล..." onkeyup="filterFlowers()" style="padding: 10px; width: 80%; max-width: 400px; font-size: 16px; border-radius: 6px; border: 1px solid #ccc;">
+</div>
+  <div class="content">
+    <div id="home" class="page active">
+        <h2>ดอกไม้มงคล 12 ชนิด</h2>
+      <div id="flowerList">
+        <div class="flower">
+          <img src="https://tse1.mm.bing.net/th?id=OIP.Z87sn-ICcg2Fpjs8upQAhAHaE8&pid=Api&P=0&h=180" alt="ดอกแก้ว" width="300">
+          <h3>ดอกแก้ว</h3>
+          <p>ดอกแก้วเป็นดอกไม้ที่มีความหมายที่หลากหลายและเป็นที่นิยมในหลายวัฒนธรรมค่ะ
+
+โดยทั่วไปแล้ว ดอกแก้วมักจะสื่อถึง:
+
+ความบริสุทธิ์และความสะอาดเนื่องจากดอกแก้วมีสีขาวบริสุทธิ์และมีกลิ่นหอมสะอาด จึงมักถูกใช้เป็นสัญลักษณ์ของความบริสุทธิ์ ไร้มลทิน
+ความรักที่บริสุทธิ์และความซื่อสัตย์ในบางบริบท ดอกแก้วสื่อถึงความรักที่จริงใจและซื่อสัตย์
+ความเป็นอมตะและความยั่งยืนด้วยลักษณะของดอกที่ขาวนวล และคงความงามแม้จะร่วงจากต้น ก็สื่อถึงความเป็นอมตะและสิ่งที่ยั่งยืนได้
+โชคดีและความเป็นสิริมงคลในประเทศไทย ดอกแก้วถือเป็นไม้มงคลนาม เชื่อว่าจะนำมาซึ่งความโชคดีและเป็นสิริมงคลแก่ผู้ปลูก
+ความสดชื่นและความหอมหวานดอกแก้วมีกลิ่นหอมฟุ้งกระจาย ทำให้รู้สึกสดชื่นและผ่อนคลาย จึงมักถูกนำมาใช้ประดับหรือสกัดเป็นน้ำหอม
+
+นอกจากนี้ ในบางวัฒนธรรมยังมีการใช้ดอกแก้วในพิธีกรรมทางศาสนาหรือประเพณีต่างๆ ด้วยค่ะ</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://img.kapook.com/u/2021/Jarosphan/Home/Garden/180653/03.jpg" alt="ดาวเรือง" width="300">
+          <h3>ดอกดาวเรือง</h3>
+          <p>ดอกดาวเรืองเป็นดอกไม้ที่มีความหมายที่หลากหลายและเป็นที่นิยมอย่างมากในหลายวัฒนธรรม โดยเฉพาะในประเทศไทย ดาวเรืองมักเกี่ยวข้องกับ:
+
+ความเจริญรุ่งเรืองและความมั่งคั่งชื่อ "ดาวเรือง" สื่อถึงความสว่างไสวและความก้าวหน้า สีเหลืองทองอร่ามของดอกดาวเรืองก็ยิ่งเสริมความหมายด้านโชคลาภและความรุ่งเรือง ทำให้มักถูกนำไปใช้ประดับในพิธีมงคลต่างๆ รวมถึงการประดับบ้านเรือนในช่วงเทศกาลเพื่อเรียกโชคลาภ
+ชีวิตที่ยืนยาว ในบางวัฒนธรรม ดอกดาวเรืองยังสื่อถึงอายุที่ยืนยาวและความคงทน
+ความจงรักภักดีในบริบทของไทย ดอกดาวเรืองเป็นดอกไม้สีเหลืองซึ่งเป็นสีประจำวันพระราชสมภพของพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร (รัชกาลที่ ๙) จึงถูกใช้เป็นสัญลักษณ์ของความจงรักภักดีและการแสดงความเคารพต่อพระองค์ท่าน
+ความทรงจำและความอาลัยในบางประเทศ เช่น เม็กซิโก ดอกดาวเรืองถูกใช้ในเทศกาล Día de Muertos (วันแห่งผู้ตาย) เพื่อนำทางดวงวิญญาณกลับมาเยี่ยมบ้าน เนื่องจากเชื่อว่ากลิ่นของดอกดาวเรืองจะช่วยดึงดูดวิญญาณผู้ล่วงลับให้กลับมา
+
+นอกจากนี้ ดอกดาวเรืองยังเป็นพืชสมุนไพรที่มีประโยชน์หลายด้าน ทั้งในการไล่แมลง และใช้ในอุตสาหกรรมอาหารและเครื่องสำอางอีกด้วย</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://images.dmc.tv/www/images/00-iimage/570729-jusmine-4.jpg" alt="ดอกมะลิ" width="300">
+          <h3>ดอกมะลิ</h3>
+          <p>เป็นดอกไม้แทนความรักอันบริสุทธิ์ กตัญญู มักใช้ในวันแม่</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://cdn.pixabay.com/photo/2023/02/04/21/32/flowers-7768218_640.jpg" alt="ดอกกล้วยไม้" width="300">
+          <h3>ดอกกล้วยไม้</h3>
+          <p>สัญลักษณ์ของความสำเร็จ ความงดงาม และความมั่นคง</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://img.kapook.com/u/2019/sireeporn/Home-101/A1.jpg" alt="ดอกพุด" width="300">
+          <h3>ดอกพุด</h3>
+          <p>ความมั่นคง เจริญก้าวหน้าในหน้าที่การงาน</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://www.disthai.com/images/editor/How-to-Grow-Globe-Amaranth-Cover-768x512.jpg" alt="ดอกบานไม่รู้โรย" width="300">
+          <h3>ดอกบานไม่รู้โรย</h3>
+          <p>แทนความรักยืนยาว ความมั่นคง ไม่เสื่อมคลาย</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtFIZmfQ_sSZDorxjK1GVYnd2dB_ad6sEycg&s" alt="ดอกเข็ม" width="300">
+          <h3>ดอกเข็ม</h3>
+          <p>ส่งเสริมสติปัญญา ความเฉลียวฉลาด มักนำไปไหว้ครู</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVk1QbikMLASiY6hFyjva8hIgnYIRBPvnaiw&s" alt="ดอกบัว" width="300">
+          <h3>ดอกบัว</h3>
+          <p>เป็นดอกไม้แห่งพุทธศาสนา สื่อถึงความบริสุทธิ์และการพ้นทุกข์</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://visitmatsumoto.com/th/nature/%E0%B8%94%E0%B8%AD%E0%B8%81%E0%B8%81%E0%B8%B8%E0%B8%AB%E0%B8%A5%E0%B8%B2%E0%B8%9A%E0%B8%81%E0%B8%B3%E0%B8%A5%E0%B8%B1%E0%B8%87%E0%B8%9A%E0%B8%B2%E0%B8%99%E0%B8%AA%E0%B8%B0%E0%B8%9E%E0%B8%A3%E0%B8%B1/attachment/img_7537/" alt="ดอกกุหลาบ" width="300">
+          <h3>ดอกกุหลาบ</h3>
+          <p>เป็นตัวแทนของความรัก ความสวยงาม และความจริงใจ</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjgOTgpuhE_9u-ULkx8BOsZGW8w5h6WW1Uww&s" alt="ดอกชวนชม" width="300">
+          <h3>ดอกชวนชม</h3>
+          <p>ชื่อมงคล ส่งเสริมเสน่ห์ ความนิยมชมชอบจากคนรอบข้าง</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://s359.kapook.com/r/600/auto/pagebuilder/0ecd335f-4608-45aa-a285-76d5ed2f21db.jpg" alt="ดอกโป๊ยเซียน" width="300">
+          <h3>ดอกโป๊ยเซียน</h3>
+          <p>เสริมโชคลาภ ความร่ำรวย นิยมปลูกเพื่อเสริมดวงเรื่องเงิน</p>
+        </div>
+      
+        <div class="flower">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXfoCq3017G8tHpAyTyzZyg8k6YVX4FFcMsQ&s" alt="ดอกโบตั๋น" width="300">
+          <h3>ดอกโบตั๋น</h3>
+          <p>เป็นดอกไม้แห่งโชคลาภ ความมั่งคั่ง ร่ำรวยตามความเชื่อจีน</p>
+        </div>
+      
+      </div>
+      
+      </div>
+
+    <div id="articles" class="page">
+  <h2>เสริมพลังชีวิตด้วยดอกไม้มงคล</h2>
+
+  <p style="font-size: 18px; line-height: 1.7;">
+    ดอกไม้ไม่เพียงแต่ให้ความงดงามและกลิ่นหอมเท่านั้น แต่ยังแฝงไว้ด้วยความหมายดี ๆ ตามความเชื่อของไทยและจีน 
+    ดอกไม้มงคลจึงเป็นสิ่งที่คนไทยนิยมปลูกไว้ประจำบ้าน หรือมอบให้ในโอกาสพิเศษเพื่อเสริมโชคลาภ ความรัก ความเจริญรุ่งเรือง และความมั่นคงในชีวิต
+  </p>
+
+  <h3>🌸 ทำไมต้อง "ดอกไม้มงคล"?</h3>
+  <p>
+    คนโบราณเชื่อว่า “สิ่งแวดล้อมที่ดี ส่งเสริมชีวิตที่ดี” การปลูกดอกไม้มงคลจึงเป็นอีกหนึ่งวิธีในการปรับพลังชีวิตภายในบ้านให้สมดุล สงบ และนำโชคดีมาเยือน
+  </p>
+
+  <h3>✨ ดอกไม้ที่นิยมปลูกเพื่อเสริมสิริมงคล</h3>
+  <ul style="line-height: 1.8;">
+    <li><strong>ดอกดาวเรือง</strong> – แทนเงินทอง ความรุ่งเรือง</li>
+    <li><strong>ดอกบัว</strong> – สื่อถึงความบริสุทธิ์ พลังแห่งธรรมะ</li>
+    <li><strong>ดอกมะลิ</strong> – ความรักบริสุทธิ์ กตัญญู</li>
+    <li><strong>ดอกเข็ม</strong> – สติปัญญา ความเฉลียวฉลาด</li>
+    <li><strong>ดอกโป๊ยเซียน</strong> – เสริมโชคลาภ ความร่ำรวย</li>
+  </ul>
+
+  <h3>🌿 ปลูกอย่างไรให้ได้ผล?</h3>
+  <p>
+    เลือกปลูกในทิศที่เหมาะสม เช่น ดอกดาวเรืองควรปลูกทางทิศตะวันออกเฉียงใต้ของบ้าน ซึ่งเป็นทิศแห่งการเงิน และหมั่นดูแลรดน้ำ ใส่ปุ๋ย พร้อมพูดคำดี ๆ กับต้นไม้ เพื่อเป็นการส่งพลังบวกให้กันและกัน
+  </p>
+
+  <blockquote style="font-style: italic; color: #555; border-left: 4px solid #e91e63; padding-left: 15px; margin: 20px 0;">
+    "เมื่อบ้านมีดอกไม้ ชีวิตก็สดใสขึ้นทุกวัน"
+  </blockquote>
+
+  <h3>📌 สรุป</h3>
+  <p>
+    ดอกไม้มงคลไม่ใช่แค่ความเชื่อ แต่เป็นศิลปะแห่งการใช้ชีวิตอย่างมีสติ และเชื่อมโยงพลังธรรมชาติเข้ากับความเป็นอยู่ของเรา อย่าลืมเลือกดอกไม้ที่ใช่...แล้วปลูกไว้ใกล้ใจคุณนะครับ 🌷
+  </p>
+</div>
+
+
+    <div id="about" class="page">
+      <h2>เกี่ยวกับเรา</h2>
+      <p>เว็บไซต์นี้จัดทำขึ้นเพื่อการศึกษาและเพื่อสงงานวิชาเขียนเว็บไซต์</p>
+    </div>
+
+    <div id="contact" class="page">
+      <h2>ติดต่อเรา</h2>
+      <p>อีเมล: jakkrphat0@gmail.com</p>
+      <p>เบอร์โทร: 0643455730</p>
+      <p>Facebook: jakkrphat Guy</p>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 เว็บไซต์ดอกไม้มงคล | จัดทำเพื่อความรู้และความงาม
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll(".tab-btn");
+    const pages = document.querySelectorAll(".page");
+
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        // ปิดทุกหน้า
+        pages.forEach(p => p.classList.remove("active"));
+        buttons.forEach(b => b.classList.remove("active"));
+
+        // เปิดหน้าที่เลือก
+        document.getElementById(btn.dataset.target).classList.add("active");
+        btn.classList.add("active");
+      });
+    });
+  </script>
+<script>
+  function filterFlowers() {
+    const input = document.getElementById("searchInput").value.toLowerCase();
+    const flowers = document.querySelectorAll("#flowerList .flower");
+
+    flowers.forEach(flower => {
+      const text = flower.innerText.toLowerCase();
+      flower.style.display = text.includes(input) ? "block" : "none";
+    });
+  }
+</script>
+
+</body>
+</html>
